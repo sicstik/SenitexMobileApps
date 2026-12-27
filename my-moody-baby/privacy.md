@@ -1,26 +1,48 @@
 # Privacy Policy — My Moody Baby
 
-*Last updated: December 21, 2026*
+*Last updated: December 27, 2026*
 
-**SenitexMobile** built **My Moody Baby** with a privacy-first approach. We do not show third-party ads, and we never sell your family’s data to formula companies, advertisers, or data brokers.
+**SenitexMobile** built **My Moody Baby** with a privacy-first approach. We show no ads, we never sell your family’s data, and your data is never sent to AI services.
 
-## Information We Collect
-To provide account syncing and rhythm tracking across devices, we collect only what you choose to provide:
-- **Account Information:** Name, email address, or sign-in credentials (via Email, Sign in with Apple, or Google Sign-In).
-- **Child & Caregiver Logs:** Child first name/nickname, date of birth (to tailor age-appropriate stages), feeding/sleep/diaper/potty logs, and optional context tags (such as teething or travel).
-- **Diagnostics:** Basic crash reports and app performance metrics to keep the app reliable.
+## The Short Version
+- **No ads.** No advertisers, formula companies or data brokers get your data.
+- **No selling.** We do not sell, rent or trade your personal or child data.
+- **No AI.** Your logs are not sent to any AI service and are not used to train AI. Predictions and patterns are calculated on your device.
+- **Guest means local.** Without an account, your logs are not sent to us.
 
-## How We Use Your Information
-- Sync logs in real time between invited caregivers in your household.
-- Calculate daily rhythms, wake windows, and non-judgmental Wellness Pulse suggestions.
-- Manage optional **Rhythms+** or **Family Lifetime** subscriptions via RevenueCat, Apple App Store, and Google Play.
+## What the App Stores
+Only what you choose to enter:
+- **About your child:** first name or nickname, date of birth and, if you choose, gender.
+- **Daily logs:** feeding (including pumping, foods, allergens and reactions), sleep, diapers and potty, and fussy moments with what helped.
+- **Health and growth:** temperature, symptoms, medicine, vaccines, visits, notes, weight, length and head size, and context tags such as teething or travel.
+- **Caregivers:** the names of the people in your family group.
+- **Account (only if you create one):** name, email address and sign-in through email, Apple or Google.
+- **Subscription (only if you buy one):** your plan and purchase history.
 
-## No Third-Party Ads or Data Selling
-My Moody Baby contains **zero third-party advertisements**. We do not sell, rent, or trade your personal or child data.
+## Where It Is Kept
+- **As a guest:** on your device. Your own device backups (such as iCloud or Google backup) may include it.
+- **With an account:** also in Google Firebase, so it can be backed up and synced between devices and caregivers.
 
-## Account Deletion & Your Rights
-You can permanently delete your account and associated data at any time from inside the app (**Family → Delete Account**), or by emailing us directly at [sicstik@gmail.com](mailto:sicstik@gmail.com).
+## Who Can See It
+- **Your family group.** Caregivers you invite can see and edit the family’s logs. Share invite codes only with people you trust.
+- **Service providers that run the app:** Google Firebase (sign-in and syncing), RevenueCat with the Apple App Store or Google Play (subscriptions), and Apple or Google if you use them to sign in. They handle data to provide those services, which can include technical details such as an IP address.
+- **Anyone you send it to.** Exports and PDF summaries go only where you choose to share them.
+
+We do not include third-party advertising, analytics or crash-reporting tools in the app. Apple or Google may share crash reports with developers if you have allowed it in your device settings.
+
+## Device Permissions
+- **Notifications** are optional reminders scheduled on your device.
+- **Calendar** is used only to add a visit you choose. The app does not read your calendar.
+
+## Deleting Your Data
+Go to **Family → Delete account & data** in the app, or email us.
+- If you are the only person in a family group, its cloud data is deleted with your account.
+- If other caregivers share the family group, you are removed from it and the family’s logs stay available to them.
+- Deleting your account does not cancel a subscription. Cancel it in your App Store or Google Play settings.
+
+## Changes
+If this policy changes, we will update this page and the date above.
 
 ## Contact Us
-If you have any questions regarding your privacy or data, contact:
+Questions about your privacy or data:
 **Email:** [sicstik@gmail.com](mailto:sicstik@gmail.com)
