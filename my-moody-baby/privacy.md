@@ -8,7 +8,7 @@
 - **No ads.** No advertisers, formula companies or data brokers get your data.
 - **No selling.** We do not sell, rent or trade your personal or child data.
 - **No AI.** Your logs are not sent to any AI service and are not used to train AI. Predictions and patterns are calculated on your device.
-- **Guest means local.** Without an account, your logs are not sent to us.
+- **Guest means local.** Without an account, your logs are not sent to us. Crash reports are (see below).
 
 ## What the App Stores
 Only what you choose to enter:
@@ -25,10 +25,13 @@ Only what you choose to enter:
 
 ## Who Can See It
 - **Your family group.** Caregivers you invite can see and edit the family’s logs. Share invite codes only with people you trust.
-- **Service providers that run the app:** Google Firebase (sign-in and syncing), RevenueCat with the Apple App Store or Google Play (subscriptions), and Apple or Google if you use them to sign in. They handle data to provide those services, which can include technical details such as an IP address.
+- **Service providers that run the app:** Google Firebase (sign-in and syncing), RevenueCat with the Apple App Store or Google Play (subscriptions), Expo (crash and error reports), and Apple or Google if you use them to sign in. They handle data to provide those services, which can include technical details such as an IP address.
 - **Anyone you send it to.** Exports and PDF summaries go only where you choose to share them.
 
-We do not include third-party advertising, analytics or crash-reporting tools in the app. Apple or Google may share crash reports with developers if you have allowed it in your device settings.
+## Crash and Error Reports
+If the app crashes or hits an error, it sends a report to Expo, the service we use to build the app. This applies to guests too. The report includes what went wrong, your device model and system version, your language setting, the app version, a random ID for this installation, and your IP address, from which Expo also works out your country. We do not add your logs, your child’s details, your name or your email to these reports. Expo keeps them for about 90 days.
+
+We include no advertising or analytics tools. Apple or Google may also share crash reports with developers if you have allowed it in your device settings.
 
 ## Device Permissions
 - **Notifications** are optional reminders scheduled on your device.
