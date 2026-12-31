@@ -1,6 +1,6 @@
 # Privacy Policy — My Moody Baby
 
-*Last updated: December 27, 2026*
+*Last updated: December 31, 2026*
 
 **SenitexMobile** built **My Moody Baby** with a privacy-first approach. We show no ads, we never sell your family’s data, and your data is never sent to AI services.
 
@@ -42,6 +42,7 @@ Go to **Family → Delete account & data** in the app, or email us.
 - If you are the only person in a family group, its cloud data is deleted with your account.
 - If other caregivers share the family group, you are removed from it and the family’s logs stay available to them.
 - Deleting your account does not cancel a subscription. Cancel it in your App Store or Google Play settings.
+- To delete some data without deleting your account, delete individual entries in the app, or email us and say what you want removed.
 
 ## Changes
 If this policy changes, we will update this page and the date above.
