@@ -18,6 +18,7 @@ Only what you choose to enter:
 - **Caregivers:** the names of the people in your family group.
 - **Account (only if you create one):** name, email address and sign-in through email, Apple or Google.
 - **Subscription (only if you buy one):** your plan and purchase history.
+- **Live timers (iPhone, with an account):** IDs from Apple that let a sleep or nursing timer started on one family phone appear on the others. The timer details, including your child’s first name, are sent through Apple’s notification service.
 
 ## Where It Is Kept
 - **As a guest:** on your device. Your own device backups (such as iCloud or Google backup) may include it.
@@ -34,7 +35,7 @@ If the app crashes or hits an error, it sends a report to Expo, the service we u
 We include no advertising or analytics tools. Apple or Google may also share crash reports with developers if you have allowed it in your device settings.
 
 ## Device Permissions
-- **Notifications** are optional reminders scheduled on your device.
+- **Notifications** are optional reminders scheduled on your device. On iPhone, a caregiver’s timer can also arrive from our server as a Live Activity.
 - **Calendar** is used only to add a visit you choose. The app does not read your calendar.
 
 ## Deleting Your Data
