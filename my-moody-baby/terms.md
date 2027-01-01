@@ -1,14 +1,14 @@
-# Terms of Service: My Moody Baby
+# Terms of Service: Moody Baby
 
 *Last updated: December 31, 2026*
 
-These terms are an agreement between you and **SenitexMobile** about the **My Moody Baby** app. By using the app, you agree to them.
+These terms are an agreement between you and **SenitexMobile** about the **Moody Baby** app. By using the app, you agree to them.
 
 ## What the App Is
-My Moody Baby helps parents and caregivers log a child's day and see patterns in those logs.
+Moody Baby helps parents and caregivers log a child's day and see patterns in those logs.
 
 ## Not Medical Advice
-My Moody Baby is not a medical device. It does not diagnose, treat, cure or prevent any condition. Predictions, patterns and summaries are estimates based on what you log, and they can be wrong. Never delay or skip medical care because of something in the app. If you are worried about your child, contact your pediatrician. In an emergency, call your local emergency number.
+Moody Baby is not a medical device. It does not diagnose, treat, cure or prevent any condition. Predictions, patterns and summaries are estimates based on what you log, and they can be wrong. Never delay or skip medical care because of something in the app. If you are worried about your child, contact your pediatrician. In an emergency, call your local emergency number.
 
 ## Your Account
 You must be at least 18 years old. You can use the app as a guest or create an account. Keep your sign-in details safe.
@@ -25,7 +25,7 @@ What you log is yours. You allow us to store and sync it so the app can work. Ho
 - Subscriptions renew automatically until you cancel. Cancel in your App Store or Google Play account settings before the next renewal date.
 - If a plan starts with a free trial, you are charged when the trial ends unless you cancel first.
 - Refunds are handled by Apple or Google under their policies and any rights you have by law.
-- "Lifetime" means for as long as My Moody Baby is offered.
+- "Lifetime" means for as long as Moody Baby is offered.
 - Deleting the app or your account does not cancel a subscription.
 
 ## Acceptable Use

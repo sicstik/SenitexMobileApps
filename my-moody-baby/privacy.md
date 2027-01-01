@@ -1,8 +1,8 @@
-# Privacy Policy — My Moody Baby
+# Privacy Policy — Moody Baby
 
 *Last updated: December 31, 2026*
 
-**SenitexMobile** built **My Moody Baby** with a privacy-first approach. We show no ads, we never sell your family’s data, and your data is never sent to AI services.
+**SenitexMobile** built **Moody Baby** with a privacy-first approach. We show no ads, we never sell your family’s data, and your data is never sent to AI services.
 
 ## The Short Version
 - **No ads.** No advertisers, formula companies or data brokers get your data.

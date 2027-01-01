@@ -10,7 +10,7 @@ If you have questions, feedback, or need help with any of our apps, please email
 
 ## Our Apps
 
-### My Moody Baby
+### Moody Baby
 A calm, non-judgmental eat, sleep, and potty rhythm tracker for parents from newborn days through toddlerhood.
 - [Support & FAQ](./my-moody-baby/)
 - [Privacy Policy](./my-moody-baby/privacy)

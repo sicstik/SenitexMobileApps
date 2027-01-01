@@ -1,6 +1,6 @@
-# My Moody Baby — Support
+# Moody Baby — Support
 
-Thank you for using **My Moody Baby**, a calm, non-judgmental rhythm tracker for feedings, sleep, and diapers/potty breaks from newborn through toddlerhood.
+Thank you for using **Moody Baby**, a calm, non-judgmental rhythm tracker for feedings, sleep, and diapers/potty breaks from newborn through toddlerhood.
 
 ## Contact Support
 Need help, found a bug, or have a feature idea?
@@ -18,7 +18,7 @@ Your 14-day free trial of Rhythms+ starts only after you have logged 3 days of d
 
 **How do I manage or cancel my subscription?**
 Subscriptions are managed directly through your Apple App Store or Google Play account settings:
-- **iOS:** Settings → [Your Name] → Subscriptions → My Moody Baby
+- **iOS:** Settings → [Your Name] → Subscriptions → Moody Baby
 - **Android:** Google Play Store → Profile icon → Payments & subscriptions → Subscriptions
 
 **How do I delete my account and data?**
@@ -27,5 +27,5 @@ Go to the **Family** tab inside the app and select **Delete Account**. This perm
 ---
 
 ## Privacy & Medical Disclaimer
-- [Read the My Moody Baby Privacy Policy](./privacy)
+- [Read the Moody Baby Privacy Policy](./privacy)
 - *Wellness Pulse insights are gentle suggestions based on patterns you log, not medical advice. Always consult your pediatrician with any health concerns.*
